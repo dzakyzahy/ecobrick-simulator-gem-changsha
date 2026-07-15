@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* === Eco-Brick Red-White Palette (Indonesia Theme) === */
+  --color-eco-50: #fef2f2;
+  --color-eco-100: #fee2e2;
+  --color-eco-200: #fecaca;
+  --color-eco-300: #fca5a5;
+  --color-eco-400: #f87171;
+  --color-eco-500: #ef4444;
+  --color-eco-600: #dc2626;
+  --color-eco-700: #b91c1c;
+  --color-eco-800: #991b1b;
+  --color-eco-900: #7f1d1d;
+  --color-eco-950: #450a0a;
+
+  /* === Concrete / Batako Palette === */
+  --color-concrete-50: #f9fafb;
+  --color-concrete-100: #f3f4f6;
+  --color-concrete-200: #e5e7eb;
+  --color-concrete-300: #d1d5db;
+  --color-concrete-400: #9ca3af;
+  --color-concrete-500: #6b7280;
+  --color-concrete-600: #4b5563;
+  --color-concrete-700: #374151;
+  --color-concrete-800: #1f2937;
+  --color-concrete-900: #111827;
+
+  --color-primary: #b91c1c;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #dc2626;
+  --color-secondary-foreground: #ffffff;
+  --color-accent: #f87171;
+  --color-accent-foreground: #450a0a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+:root {
+  --background: #fef2f2;
+  --foreground: #7f1d1d;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+}
+
+/* Red-White scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #fef2f2; }
+::-webkit-scrollbar-thumb { background: #fca5a5; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #f87171; }
+
+/* SDGs Marquee */
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+/* Red-White gradient utilities */
+.eco-gradient {
+  background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 50%, #dc2626 100%);
+}
+.eco-gradient-light {
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 50%, #fecaca 100%);
+}
+
+/* Hide scrollbar for tab nav */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
