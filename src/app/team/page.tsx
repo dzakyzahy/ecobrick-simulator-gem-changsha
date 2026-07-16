@@ -77,14 +77,11 @@ export default function TeamPage() {
                         <div className="relative h-20 w-20 lg:h-24 lg:w-24">
                             <Image src="/assets/Logo_ITB.png" alt="ITB" fill className="object-contain" />
                         </div>
-                        <div className="relative h-20 w-20 lg:h-24 lg:w-24">
-                            <Image src="/assets/Logo_FTTM_Baru.png" alt="FTTM" fill className="object-contain" />
+                        <div className="relative h-16 w-32 lg:h-20 lg:w-40 rounded-lg bg-white p-2 shadow-sm border border-gray-100">
+                            <Image src="/assets/GEM_LOGO.jpg" alt="GEM" fill className="object-contain p-2" />
                         </div>
-                        <div className="relative h-20 w-20 lg:h-24 lg:w-24">
-                            <Image src="/assets/GEM_LOGO.jpg" alt="GEM" fill className="object-contain" />
-                        </div>
-                        <div className="relative h-20 w-20 lg:h-24 lg:w-24">
-                            <Image src="/assets/PPIT_CHANGSHA_LOGO.jpg" alt="PPIT Changsha" fill className="object-contain" />
+                        <div className="relative h-16 w-32 lg:h-20 lg:w-40 rounded-lg bg-white p-2 shadow-sm border border-gray-100">
+                            <Image src="/assets/PPIT_CHANGSHA_LOGO.jpg" alt="PPIT Changsha" fill className="object-contain p-2" />
                         </div>
                     </div>
                 </div>

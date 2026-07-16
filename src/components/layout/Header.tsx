@@ -17,10 +17,10 @@ export function Header() {
                 <div className="container relative mx-auto flex h-14 items-center justify-between px-3 lg:h-20 lg:px-4">
 
                     {/* Logos Section - Left */}
-                    {/* Mobile (sm): hidden | Tablet (md): 2 logos small | Desktop (lg): 4 logos full size */}
-                    <div className="hidden items-center gap-1.5 md:flex md:gap-1.5 lg:gap-2.5">
-                        {/* ITB Logo — always visible on md+ */}
-                        <div className="relative h-[30px] w-[30px] overflow-hidden rounded-full border border-eco-400/30 bg-white/10 shadow-sm backdrop-blur-sm lg:h-[40px] lg:w-[40px]">
+                    {/* Mobile (sm): hidden | Tablet (md): 3 logos small | Desktop (lg): 3 logos full size */}
+                    <div className="hidden items-center gap-2 md:flex lg:gap-3">
+                        {/* ITB Logo */}
+                        <div className="relative h-[32px] w-[32px] overflow-hidden rounded-full border border-eco-400/30 bg-white/90 shadow-sm backdrop-blur-sm lg:h-[40px] lg:w-[40px]">
                             <Image
                                 src="/assets/Logo_ITB.png"
                                 alt="Logo ITB"
@@ -28,31 +28,22 @@ export function Header() {
                                 className="object-contain p-0.5"
                             />
                         </div>
-                        {/* FTTM Logo — always visible on md+ */}
-                        <div className="relative h-[30px] w-[30px] overflow-hidden rounded-full border border-eco-400/30 bg-white/10 shadow-sm backdrop-blur-sm lg:h-[40px] lg:w-[40px]">
-                            <Image
-                                src="/assets/Logo_FTTM_Baru.png"
-                                alt="Logo FTTM"
-                                fill
-                                className="object-contain p-0.5"
-                            />
-                        </div>
-                        {/* GEM Logo — only on lg+ */}
-                        <div className="relative hidden h-[40px] w-[40px] overflow-hidden rounded-full border border-eco-400/30 bg-white/10 shadow-sm backdrop-blur-sm lg:block">
+                        {/* GEM Logo */}
+                        <div className="relative h-[32px] w-[56px] overflow-hidden rounded-md border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[38px] lg:w-[68px]">
                             <Image
                                 src="/assets/GEM_LOGO.jpg"
                                 alt="Logo GEM"
                                 fill
-                                className="object-contain p-0.5"
+                                className="object-contain p-1"
                             />
                         </div>
-                        {/* PPIT Changsha Logo — only on lg+ */}
-                        <div className="relative hidden h-[40px] w-[40px] overflow-hidden rounded-full border border-eco-400/30 bg-white/10 shadow-sm backdrop-blur-sm lg:block">
+                        {/* PPIT Changsha Logo */}
+                        <div className="relative h-[32px] w-[56px] overflow-hidden rounded-md border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[38px] lg:w-[68px]">
                             <Image
                                 src="/assets/PPIT_CHANGSHA_LOGO.jpg"
                                 alt="Logo PPIT Changsha"
                                 fill
-                                className="object-contain p-0.5"
+                                className="object-contain p-1"
                             />
                         </div>
                     </div>
