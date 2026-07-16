@@ -20,7 +20,7 @@ export function Header() {
                     {/* Mobile (sm): hidden | Tablet (md): 3 logos small | Desktop (lg): 3 logos full size */}
                     <div className="hidden items-center gap-2 md:flex lg:gap-3">
                         {/* ITB Logo */}
-                        <div className="relative h-[32px] w-[32px] overflow-hidden rounded-full border border-eco-400/30 bg-white/90 shadow-sm backdrop-blur-sm lg:h-[40px] lg:w-[40px]">
+                        <div className="relative h-[36px] w-[36px] overflow-hidden rounded-full border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[46px] lg:w-[46px]">
                             <Image
                                 src="/assets/Logo_ITB.png"
                                 alt="Logo ITB"
@@ -29,7 +29,7 @@ export function Header() {
                             />
                         </div>
                         {/* GEM Logo */}
-                        <div className="relative h-[32px] w-[56px] overflow-hidden rounded-md border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[38px] lg:w-[68px]">
+                        <div className="relative h-[36px] w-[90px] overflow-hidden rounded-lg border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[46px] lg:w-[124px]">
                             <Image
                                 src="/assets/GEM_LOGO.jpg"
                                 alt="Logo GEM"
@@ -38,7 +38,7 @@ export function Header() {
                             />
                         </div>
                         {/* PPIT Changsha Logo */}
-                        <div className="relative h-[32px] w-[56px] overflow-hidden rounded-md border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[38px] lg:w-[68px]">
+                        <div className="relative h-[36px] w-[36px] overflow-hidden rounded-lg border border-eco-400/30 bg-white/95 shadow-sm backdrop-blur-sm lg:h-[46px] lg:w-[46px]">
                             <Image
                                 src="/assets/PPIT_CHANGSHA_LOGO.jpg"
                                 alt="Logo PPIT Changsha"
